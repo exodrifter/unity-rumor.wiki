@@ -1,4 +1,4 @@
-Rumor is a framework that requires some set-up by a developer, which this guide covers. If you are a writer and interested in learning how to script for Rumor, see the [Scripting for Rumor](/exodrifter/unity-rumor/wiki/Scripting) guide instead.
+Rumor is a framework that requires some set-up by a developer, which this guide covers. If you are a writer and interested in learning how to script for Rumor, see the [Scripting for Rumor](/exodrifter/unity-rumor/wiki/Scripting-for-Rumor) guide instead.
 
 <a name="Adding_Rumor_to_the_project" />
 # Adding Rumor to the project
