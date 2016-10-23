@@ -8,4 +8,4 @@ You can then import the package as you would with any other Unity package by goi
 
 The second, more advanced option is to add the repository as a submodule in your git project. This is a good choice if you want to always get the latest updates. Using submodules will not be covered in this guide, but [Pro Git has an excellent guide](https://git-scm.com/book/en/v2/Git-Tools-Submodules) if you are interested in learning more.
 
-You are now ready to start using Rumor. If you are interested in information on how to integrate Rumor, see the [Integrating Rumor](/exodrifter/unity-rumor/wiki/Integrating) page.
+You are now ready to start using Rumor. If you are interested in information on how to integrate Rumor, see the [Integrating Rumor](/exodrifter/unity-rumor/wiki/Integrating-Rumor) page.
