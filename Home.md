@@ -4,4 +4,4 @@ This library is a good fit for teams that need a dialog system in their game, wa
 
 - [Getting started](/exodrifter/unity-rumor/wiki/Getting_Started)
 - [Integrating Rumor](/exodrifter/unity-rumor/wiki/Integrating)
-- [Scripting For Rumor](/exodrifter/unity-rumor/wiki/Scripting)
+- [Scripting for Rumor](/exodrifter/unity-rumor/wiki/Scripting)
