@@ -3,5 +3,5 @@ Rumor is a free, open source narrative content framework meant to be integrated 
 This library is a good fit for teams that need a dialog system in their game, want a scripting language for writers to use, and need an engine for running the dialog. This library does not and will not contain any rendering capabilities.
 
 - [Getting started](/exodrifter/unity-rumor/wiki/Getting-Started)
-- [Integrating Rumor](/exodrifter/unity-rumor/wiki/Integrating)
-- [Scripting for Rumor](/exodrifter/unity-rumor/wiki/Scripting)
+- [Integrating Rumor](/exodrifter/unity-rumor/wiki/Integrating-Rumor)
+- [Scripting for Rumor](/exodrifter/unity-rumor/wiki/Scripting-for-Rumor)
