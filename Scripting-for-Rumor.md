@@ -30,7 +30,7 @@ The expression command starts with `$`. It executes any expression that follows 
 $ me = "Me"
 ```
 
-In this case, you are setting the variable `me` to the value `Me`.
+In this case, you are setting the variable `me` to the value `Me`. For more information about expressions and how to use them, see the [Expressions](/exodrifter/unity-rumor/wiki/Expressions) page.
 
 <a name="say" />
 ## say
