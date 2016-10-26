@@ -34,13 +34,13 @@ In this case, you are setting the variable `me` to the value `Me`. For more info
 
 <a name="say" />
 ## say
-If you want to say something, use the `say` command. The `say` command clears the previous stage, if there was any, and replaces it with the specified dialog.
+If you want to say something, use the `say` command. The `say` command clears the stage and replaces it with the specified dialog.
 
 ```
 say "Hello world!"
 ```
 
-In this case, the stage is cleared, if there was any, and replaced it with the dialog "Hello world!". You can also specify a speaker:
+In this case, the stage is cleared and replaced it with the dialog "Hello world!". You can also specify a speaker:
 
 ```
 $ me = "Me"
@@ -62,7 +62,7 @@ say me "I'm speaking at the same time as you."
 add you "Hello!"
 ```
 
-When this is executed, the stage will contain the speaker "Me" saying "I'm speaking at the same time as you.", and then it will also contain the speaker "You" saying "Hello!"
+When this is executed, the stage will contain the speaker "Me" saying "I'm speaking at the same time as you.", and then it will _also_ contain the speaker "You" saying "Hello!"
 
 The `add` command can also be used to append more dialog to the end of the previous say. This only works if the speaker is the same person.
 
@@ -144,7 +144,7 @@ label start:
     say "Isn't that great?"
     say "We can eat oranges for forever!"
     jump start
-    say "This never gets executed"
+    say "This dialog is never seen."
 ```
 
 <a name="call" />
