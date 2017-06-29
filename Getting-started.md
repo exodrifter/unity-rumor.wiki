@@ -1,7 +1,8 @@
 Rumor is a framework that requires some set-up by a developer, which this guide covers. If you are a writer and interested in learning how to script for Rumor, see the [Scripting for Rumor](/exodrifter/unity-rumor/wiki/Scripting-for-Rumor) guide instead.
 
-<a name="Adding_Rumor_to_the_project" />
-# Adding Rumor to the project
+<a name="Installing_Rumor" />
+
+# Installing Rumor
 There are a few different ways to include Rumor in Unity. The first, less advanced option is to download the latest `.unitypackage` release from the [releases page](/exodrifter/unity-rumor/releases).
 
 You can then import the package as you would with any other Unity package by going to `Assets > Import Package > Custom Package...`, and then selecting the package you downloaded.
