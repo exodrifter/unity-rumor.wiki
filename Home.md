@@ -1,5 +1,10 @@
-Rumor is a free, open source narrative content framework meant to be integrated into any Unity3D game that needs a dialog system. This library is a good fit for teams that want a scripting language for writers to use and need an easy-to-use API for running the dialog. This library does not and will not contain any rendering capabilities.
+Rumor is an open source Unity3D framework for writing dialog trees. It provides an easy to use language for writers and an easy to use API for coders. This framework only handles parsing and execution and is not an engine like Ren'Py or Twine. This means that while it does not provide any visual styles of its own, you have complete freedom to implement your own.
 
-- [Getting started](/exodrifter/unity-rumor/wiki/Getting-Started)
-- [Integrating Rumor](/exodrifter/unity-rumor/wiki/Integrating-Rumor)
-- [Scripting for Rumor](/exodrifter/unity-rumor/wiki/Scripting-for-Rumor)
+# Writers
+- [Beginner's Guide](/exodrifter/unity-rumor/wiki/Writer/Beginners-Guide)
+
+# Coders
+- [Integrating Rumor](/exodrifter/unity-rumor/wiki/Developer/Integrating-Rumor)
+
+# Reference
+- [Commands](/exodrifter/unity-rumor/wiki/Reference/Commands)
