@@ -1,6 +1,6 @@
 This is the guide for Rumor scripting. If you are a developer interested in integrating Rumor into your project, see the [Integrating Rumor][] Guide instead.
 
-Unfortunately, due to the nature that Rumor is only a framework, there is no easy way to try any of the examples in this guide right away. You will either need the assistance of a developer or you will need to integrate Rumor yourself. After Rumor has been integrated into a project, all examples can be saved in a text file and be run by Rumor. The exact process by which a text file is sent to Rumor so it can be run depends on how Rumor has been integrated.
+Unfortunately, due to the nature that Rumor is only a framework, there is no easy way to try any of the examples in this guide right away. You will either need the assistance of a developer or you will need to integrate Rumor yourself. After Rumor has been integrated into a project, all examples can be saved in a text file and be run by Rumor. The exact process by which a text file is sent to Rumor, so it can be run, depends on how Rumor has been integrated.
 
 Additionally, given the many different ways Rumor can be integrated, any sentence that refers to "input" from the user refers to the method by which Rumor is asked to advance to the next line. In most projects, this input will be a mouse button click, a keyboard button, or a controller button.
 
@@ -9,7 +9,6 @@ Additionally, given the many different ways Rumor can be integrated, any sentenc
 A Rumor script is composed of many lines, each of which can contain a statement. A statement is something that can be understood by the Rumor dialog system. Every statement in Rumor starts with a command.
 
 Rumor also uses an abstract concept of a "stage". [The Stage][] is the current state of the dialog. For example, if someone says "orange", the stage now contains that person saying "orange". It's possible for multiple people to be saying something on the stage at once, as would be the case if people were speaking at the same time.
-
 
 # Basic Example
 
@@ -198,7 +197,7 @@ say "The dialog has ended before this is printed.
 
 More commands can also be found in the [Command Reference][]
 
-[Integrating Rumor]: /exodrifter/unity-rumor/wiki/Developer/Integrating-Rumor
-[The Stage]: /exodrifter/unity-rumor/wiki/Reference/The-Stage
-[Expressions]: /exodrifter/unity-rumor/wiki/Reference/Expressions
-[Command Reference]: /exodrifter/unity-rumor/wiki/Reference/Commands
+[Integrating Rumor]: /exodrifter/unity-rumor/wiki/Integrating-Rumor
+[The Stage]: /exodrifter/unity-rumor/wiki/The-Stage
+[Expressions]: /exodrifter/unity-rumor/wiki/Expressions
+[Command Reference]: /exodrifter/unity-rumor/wiki/Commands
