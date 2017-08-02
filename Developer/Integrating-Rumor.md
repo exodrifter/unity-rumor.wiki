@@ -18,9 +18,102 @@ You can install Rumor by adding the repository as a submodule in your git projec
 
 Setting up Rumor using submodules will not be covered in this guide, but [Pro Git has an excellent guide][] if you are interested in learning more.
 
-# Rumor Hooks
+# Integrating Rumor
+
+A complete example can be found in the [Examples](/exodrifter/unity-rumor/blob/master/Examples/RumorScriptExample.cs) folder if you prefer to learn by example rather than by a guide.
+
+## Compilation
+
+To compile a new Rumor, you need a string which contains the contents of the script you wish to execute. For example:
+
+```
+/// <summary>
+/// This is an example of how a Rumor may be intialized using a script.
+/// </summary>
+public class Example : MonoBehaviour
+{
+	private Rumor rumor;
+
+	void Awake()
+	{
+			var str = "say \"Hello World!\"";
+			rumor = new Rumor(str);
+	}
+}
+```
+
+There are many ways to retrieve the script to compile. In this example, the script is embedded directly in the source code, but it can also be loaded from disk, downloaded from a server, or retrieved from a custom class that procedurally generates new scripts.
+
+If you wish to have more control over the compilation of the script, you can also create your own compiler, or configure the RumorCompiler. For example, if you wish to use two spaces to indicate an indentation instead of four:
+
+```
+var obj = new RumorCompiler(2).Compile(str);
+rumor = new Rumor(obj)
+```
+
+## Configuration
+After creating the Rumor, you can continue to configure default values. For example, it can be useful to configure the name of the default speaker:
+
+```
+rumor.Scope.DefaultSpeaker = "Narrator";
+```
+
+## Execution
+
+Finally, you can start execution of the Rumor script by calling `Run()` and passing the resulting IEnumerator to a `StartCoroutine()` call. For example:
+
+```
+StartCoroutine(rumor.Run());
+```
+
+You will also need to update the rumor manually in the Update method. For example:
+
+```
+void Update()
+{
+	rumor.Update(Time.deltaTime);
+}
+```
+
+## Input
+
+Rumor needs to be notified when the user wants to continue the dialog after they have finished reading and also needs to be notified of which choice the user has selected if a choice is available. This can be done by calling the `Advance()` and `Choose(int)` methods, respectively. For example:
+
+```
+if (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Space)) {
+	rumor.Advance();
+}
+if (Input.GetKeyDown(KeyCode.Alpha1)) {
+	rumor.Choose(0);
+}
+if (Input.GetKeyDown(KeyCode.Alpha2)) {
+	rumor.Choose(1);
+}
+```
+
+You can route input to Rumor any way you desire; it may be better to use a UI element to display choices and have that provide the index number of the choice to the `Choose` method instead of hard coding it to a key.
+
+## Fetching
+
+Rumor does not provide any visual capabilities and leaves the implementation of it up to you. You can poll for what should be displayed by calling various methods on RumorState, which represents [The Stage][].
+
+The state can be accessed through the variable `State`. `rumor.State.Dialog` is a dictionary of characters and their respective lines and `rumor.State.Choices` is a list of choices.
+
+Instead of polling the state, you can also subscribe to events on the state to be notified when dialog or choices have been added. You can see the [RumorState](https://github.com/exodrifter/unity-rumor/blob/master/Engine/RumorState.cs) source code for a listing of events you can subscribe to. Some examples of events include:
+
+* `OnSetDialog`
+* `OnAddDialog`
+* `OnClear`
 
 Rumor works by allowing you to query or ask for updates to [The Stage](/exodrifter/unity-rumor/wiki/The-Stage).
 
+## Hooks
+
+You may want to add the ability to play sounds or trigger a number of different methods or effects in Unity. You can do so by using any of the `Bind` methods on the Rumor. The bound methods can then be called from an expression statement in a Rumor script.
+
+The rest of the integration is mostly deciding on a visual style with which to present [The Stage][] to the user and implementing it.
+
 [Beginner's Guide]: /exodrifter/unity-rumor/wiki/Beginners-Guide
 [Pro Git has an excellent guide]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
+[The State]: /exodrifter/unity-rumor/wiki/The-State
+
