@@ -105,8 +105,6 @@ Instead of polling the state, you can also subscribe to events on the state to b
 * `OnAddDialog`
 * `OnClear`
 
-Rumor works by allowing you to query or ask for updates to [The Stage](/exodrifter/unity-rumor/wiki/The-Stage).
-
 ## Hooks
 
 You may want to add the ability to play sounds or trigger a number of different methods or effects in Unity. You can do so by using any of the `Bind` methods on the Rumor. The bound methods can then be called from an expression statement in a Rumor script.
@@ -115,5 +113,5 @@ The rest of the integration is mostly deciding on a visual style with which to p
 
 [Beginner's Guide]: /exodrifter/unity-rumor/wiki/Beginners-Guide
 [Pro Git has an excellent guide]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
-[The State]: /exodrifter/unity-rumor/wiki/The-State
+[The Stage]: /exodrifter/unity-rumor/wiki/The-State
 
