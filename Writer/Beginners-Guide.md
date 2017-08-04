@@ -123,7 +123,7 @@ If the player chooses "Eat an orange", they will then see the dialog "You eat an
 Control flow commands are more advanced, but also let you have more interactive scripts.
 
 ## if, else, and elif
-`if`, `else`, and `elif` can be used to choose different options depending on the value of a variable. For example:
+`if`, `else`, and `elif` are conditional commands that can be used to choose different options depending on the value of a variable. For example:
 
 ```
 $ foo = 3
@@ -134,6 +134,20 @@ if foo == 3:
 if foo > 3:
     say "You have too many oranges!"
 ```
+
+These conditional commands can also be used to "skip" choices, in addition to many other uses. For example:
+
+```
+choice "I turned away":
+    say "I turned away, for I had no money."
+if money >= 4:
+    choice "I paid 4 coins to enter.":
+        money = money - 4 # Sorry I haven't implemented -= yet
+        say "I entered the gates to the theme park."
+choose
+```
+
+In the above example, the first choice is always added, but the second choice is never added unless the value of `money` is greater than or equal to `4`. The user never sees the second choice.
 
 ## label
 A label is a location in the script that can be jumped to or called (which we are about to cover). Labels are also ways to categorize sections of code. You can add code to a label by indenting it (by either using tabs or spaces -- but pick one and stick with it!). For example:
