@@ -64,7 +64,7 @@ $ print("Hello world!")
 
 When choosing a name for a binding, it is recommended to avoid any names that are prefixed with `_`, as those names are reserved for default bindings.
 
-# Default Bindings
+## Default Bindings
 
 Rumor has several default bindings available. The default bindings can be loaded by calling the method `rumor.SetupDefaultBindings()`. The default bindings are briefly described below:
 
@@ -91,25 +91,25 @@ When using math operators with variables of different types, Rumor implicitly de
 
 **Addition (+)**
 
-|          |**bool**  |**int**   |**float** |**string**|**object**|
-|---------:|----------|----------|----------|----------|----------|
-|  **bool**|ERROR     |ERROR     |ERROR     |string    |ERROR     |
-|   **int**|ERROR     |int       |float     |string    |int†      |
-| **float**|ERROR     |float     |float     |string    |float†    |
-|**string**|string    |string    |string    |string    |string    |
-|**object**|ERROR     |int†      |float†    |string    |ERROR     |
+|          |**null**  |**bool**  |**int**   |**float** |**string**|**object**|
+|---------:|----------|----------|----------|----------|----------|----------|
+|  **null**|null      |ERROR     |int       |float     |string    |ERROR     |
+|  **bool**|ERROR     |ERROR     |ERROR     |ERROR     |string    |ERROR     |
+|   **int**|int       |ERROR     |int       |float     |string    |int       |
+| **float**|float     |ERROR     |float     |float     |string    |float     |
+|**string**|string    |string    |string    |string    |string    |string    |
+|**object**|ERROR     |ERROR     |int       |float     |string    |ERROR     |
 
 **Subtraction (-), Multiplication (*), and Division (/)**
 
-|          |**bool**  |**int**   |**float** |**string**|**object**|
-|---------:|----------|----------|----------|----------|----------|
-|  **bool**|ERROR     |ERROR     |ERROR     |ERROR     |ERROR     |
-|   **int**|ERROR     |int       |float     |ERROR     |int†      |
-| **float**|ERROR     |float     |float     |ERROR     |float†    |
-|**string**|ERROR     |ERROR     |ERROR     |ERROR     |ERROR     |
-|**object**|ERROR     |int†      |float†    |ERROR     |ERROR     |
-
-† Only works if object is null, in which case the value is treated as 0.
+|          |**null**  |**bool**  |**int**   |**float** |**string**|**object**|
+|---------:|----------|----------|----------|----------|----------|----------|
+|  **null**|null      |ERROR     |int       |float     |ERROR     |ERROR     |
+|  **bool**|ERROR     |ERROR     |ERROR     |ERROR     |ERROR     |ERROR     |
+|   **int**|int       |ERROR     |int       |float     |ERROR     |int       |
+| **float**|float     |ERROR     |float     |float     |ERROR     |float     |
+|**string**|ERROR     |ERROR     |ERROR     |ERROR     |ERROR     |ERROR     |
+|**object**|ERROR     |ERROR     |int       |float     |ERROR     |ERROR     |
 
 ## Assignment Operators
 
