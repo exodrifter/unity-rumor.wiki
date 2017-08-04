@@ -147,7 +147,7 @@ if money >= 4:
 choose
 ```
 
-In the above example, the first choice is always added, but the second choice is never added unless the value of `money` is greater than or equal to `4`. The user never sees the second choice.
+In the above example, the first choice is always added, but the second choice is never added unless the value of `money` is greater than or equal to `4`. If the second choice is not added, the user will never see it.
 
 ## label
 A label is a location in the script that can be jumped to or called (which we are about to cover). Labels are also ways to categorize sections of code. You can add code to a label by indenting it (by either using tabs or spaces -- but pick one and stick with it!). For example:
