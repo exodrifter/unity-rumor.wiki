@@ -1,4 +1,3 @@
-# Commands Reference
 A Rumor script is composed of multiple statements, a statement is a line in a
 Rumor script, and every statement in Rumor starts with a command. This is a list
 of commands that are available in Rumor:
