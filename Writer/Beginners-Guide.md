@@ -1,4 +1,4 @@
-This is the guide for Rumor scripting. If you are a developer interested in integrating Rumor into your project, see the [Integrating Rumor][] Guide instead.
+This is the guide for Rumor scripting. If you are a developer interested in integrating Rumor into your project, see the [Integrating Rumor][] guide instead.
 
 Unfortunately, due to the nature that Rumor is only a framework, there is no easy way to try any of the examples in this guide right away. You will either need the assistance of a developer or you will need to integrate Rumor yourself. After Rumor has been integrated into a project, all examples can be saved in a text file and be run by Rumor. The exact process by which a text file is sent to Rumor, so it can be run, depends on how Rumor has been integrated.
 
