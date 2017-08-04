@@ -68,9 +68,9 @@ When choosing a name for a binding, it is recommended to avoid any names that ar
 
 Rumor has several default bindings available. The default bindings can be loaded by calling the method `rumor.SetupDefaultBindings()`. The default bindings are briefly described below:
 
-* `_auto_advance(float)` The amount of time in seconds before the script should attempt to automatically advance
-* `_cancel_count()` The number of times the rumor has been cancelled
-* `_finish_count()` The number of times the rumor has been finished
+* `_auto_advance(float)` Sets the amount of time in seconds before the script should attempt to automatically advance
+* `_cancel_count()` Returns the number of times the rumor has been cancelled
+* `_finish_count()` Returns the number of times the rumor has been finished
 * `_choice()` Returns the contents of the last chosen choice
 * `_set_default_speaker(object)` Sets the default speaker
 
