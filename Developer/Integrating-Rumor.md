@@ -111,10 +111,6 @@ Instead of polling the state, you can also subscribe to events on the state to b
 
 You may want to add the ability to play sounds or trigger a number of different methods or effects in Unity. You can do so by using any of the `Bind` methods on the Rumor. The bound methods can then be called from an expression statement in a Rumor script. More information on bindings can be found in the [expressions reference](https://github.com/exodrifter/unity-rumor/wiki/Expressions#bindings).
 
-[Beginner's Guide]: /exodrifter/unity-rumor/wiki/Beginners-Guide
-[Pro Git has an excellent guide]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
-[The Stage]: /exodrifter/unity-rumor/wiki/The-State
-
 ## Saving
 
 Serialization in Rumor doesn't save just the marker of where you are. Instead, when you serialize Rumor, all of the compiled object code (the object representation of the script) along with the position of your iterator and what variables are in your scope are saved. If this is too much space or undesirable, you can also serialize just the scope.
@@ -146,3 +142,7 @@ private static T Deserialize<T>(MemoryStream stream)
 ```
 
 This is not the only way to serialize the data, but it is one of the many .NET serialization examples that can be given.
+
+[Beginner's Guide]: /exodrifter/unity-rumor/wiki/Beginners-Guide
+[Pro Git has an excellent guide]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
+[The Stage]: /exodrifter/unity-rumor/wiki/Beginners-Guide#general-structure
