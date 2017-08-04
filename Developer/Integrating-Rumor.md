@@ -115,3 +115,34 @@ You may want to add the ability to play sounds or trigger a number of different 
 [Pro Git has an excellent guide]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
 [The Stage]: /exodrifter/unity-rumor/wiki/The-State
 
+## Saving
+
+Serialization in Rumor doesn't save just the marker of where you are. Instead, when you serialize Rumor all of the compiled object code (the object representation of the script) along with the position of your iterator and what variables are in your scope are saved. If this is too much space or undesirable, you can also serialize just the scope.
+
+You can use .NET serialization for Rumor, but you can't use Unity serialization because this library has been developed to be compatible with .NET applications.
+
+To serialize:
+
+```
+private static MemoryStream Serialize<T>(T o)
+{
+	MemoryStream stream = new MemoryStream();
+	IFormatter formatter = new BinaryFormatter();
+	formatter.Serialize(stream, o);
+	return stream;
+}
+```
+
+To deserialize:
+
+```
+private static T Deserialize<T>(MemoryStream stream)
+{
+	IFormatter formatter = new BinaryFormatter();
+	stream.Seek(0, SeekOrigin.Begin);
+	object rumor = formatter.Deserialize(stream);
+	return (T)rumor;
+}
+```
+
+This is not the only way to serialize the data, but it is one of the many .NET serialization examples that can be given.
