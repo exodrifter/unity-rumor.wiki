@@ -22,7 +22,7 @@ of commands that are available in Rumor:
 ```
 $ [expression]
 ```
-Used to execute [expressions](/exodrifter/unity-rumor/wiki/Reference/Expressions).
+Used to execute [expressions](/exodrifter/unity-rumor/wiki/Expressions).
 
 ## add
 ```
