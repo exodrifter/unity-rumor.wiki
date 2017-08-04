@@ -156,8 +156,21 @@ There is one logic operator, the `.` operator.
 
 ## Operator Precedence
 
-The precedence of operators is:
+The precedence of operators from highest to lowest priority is:
 
-|High|   |   |   |   |   |     |     |    |    |    |    |    |    |    |Low|
-|:--:|:-:|:-:|:-:|:-:|:-:|:---:|:---:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:-:|
-|`.` |`!`|`*`|`/`|`+`|`-`|`and`|`xor`|`or`|`==`|`!=`|`*=`|`/=`|`+=`|`-=`|`=`|
+* `.`
+* `!`
+* `*`
+* `/`
+* `+`
+* `-`
+* `and`
+* `xor`
+* `or`
+* `==`
+* `!=`
+* `*=`
+* `/=`
+* `+=`
+* `-=`
+* `=`
