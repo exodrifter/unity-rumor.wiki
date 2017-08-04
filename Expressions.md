@@ -184,7 +184,7 @@ $ a.Print("Hello world!")
 $ b = a.bar
 ```
 
-In the above script, the variable `a` is assigned a value of type `Foo`. Then, we call the print method on Foo. Lastly, we assign the value of the bar member variable to `b`.
+In the above script, the variable `a` is assigned a value of type `Foo`. Then, we call the print method on Foo. Lastly, we assign the value of the `bar`, which is `5`, to the variable `b`.
 
 ## Operator Precedence
 
