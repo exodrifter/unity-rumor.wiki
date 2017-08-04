@@ -8,3 +8,4 @@ Rumor is an open source Unity3D framework for writing dialog trees. It provides 
 
 # Reference
 - [Commands](/exodrifter/unity-rumor/wiki/Commands)
+- [Expressions](/exodrifter/unity-rumor/wiki/Expressions)
