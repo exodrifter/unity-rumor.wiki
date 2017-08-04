@@ -152,7 +152,39 @@ Note that the `!` operator does not use an expression on both the left and right
 
 ## Logic Operators
 
-There is one logic operator, the `.` operator.
+There is one logic operator, the `.` operator. It can be used to execute public methods and access public member variables on objects. For example:
+
+**C#**
+
+```
+class Foo
+{
+    public float bar;
+
+    public Foo(float f) { bar = f; }
+
+    public void Print(string message)
+    {
+        Debug.Log(message)
+    }
+}
+```
+
+**C# Binding**
+
+```
+rumor.Bind<float>("new_foo", (f) => { return new Foo(f); });
+```
+
+**Rumor script**
+
+```
+$ a = new_foo(5)
+$ a.Print("Hello world!")
+$ b = a.bar
+```
+
+In the above script, the variable `a` is assigned a value of type `Foo`. Then, we call the print method on Foo. Lastly, we assign the value of the bar member variable to `b`.
 
 ## Operator Precedence
 
