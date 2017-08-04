@@ -7,6 +7,7 @@ of commands that are available in Rumor:
 - [call](#call)
 - [choice](#choice)
 - [choose](#choose)
+- [clear](#clear)
 - [elif](#elif)
 - [else](#else)
 - [if](#if)
@@ -29,7 +30,8 @@ add (character) [expression]
 ```
 Adds dialog with the contents of `expression` spoken by `character`. If
 `character` is not specified, then the default speaker (typically the narrator)
-is used instead.
+is used instead. The character can only be specified using a variable; it
+cannot be specified using another expression.
 
 ## call
 ```
@@ -52,6 +54,15 @@ this choice is selected.
 choose
 ```
 Pauses execution until a choice is picked.
+
+## clear
+```
+clear (dialog|choices)
+```
+If neither `dialog` or `choices` is specified, clears the dialog and choices from the stage.
+
+If `dialog` is specified, the dialog is cleared from the stage.
+If `choices` is specified, the choices are cleared from the stage.
 
 ## elif
 ```
