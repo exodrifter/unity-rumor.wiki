@@ -18,7 +18,7 @@ You can install Rumor by adding the repository as a submodule in your git projec
 
 Setting up Rumor using submodules will not be covered in this guide, but [Pro Git has an excellent guide][] if you are interested in learning more.
 
-# Integrating Rumor
+# Rumor Setup
 
 A complete example can be found in the [Examples](/exodrifter/unity-rumor/blob/master/Examples/RumorScriptExample.cs) folder if you prefer to learn by example rather than by a guide.
 
@@ -75,6 +75,8 @@ void Update()
 }
 ```
 
+# Integrating Rumor
+
 ## Input
 
 Rumor needs to be notified when the user wants to continue the dialog after they have finished reading and also needs to be notified of which choice the user has selected if a choice is available. This can be done by calling the `Advance()` and `Choose(int)` methods, respectively. For example:
@@ -105,11 +107,9 @@ Instead of polling the state, you can also subscribe to events on the state to b
 * `OnAddDialog`
 * `OnClear`
 
-## Hooks
+## Bindings
 
-You may want to add the ability to play sounds or trigger a number of different methods or effects in Unity. You can do so by using any of the `Bind` methods on the Rumor. The bound methods can then be called from an expression statement in a Rumor script.
-
-The rest of the integration is mostly deciding on a visual style with which to present [The Stage][] to the user and implementing it.
+You may want to add the ability to play sounds or trigger a number of different methods or effects in Unity. You can do so by using any of the `Bind` methods on the Rumor. The bound methods can then be called from an expression statement in a Rumor script. More information on bindings can be found in the [expressions reference](https://github.com/exodrifter/unity-rumor/wiki/Expressions#bindings).
 
 [Beginner's Guide]: /exodrifter/unity-rumor/wiki/Beginners-Guide
 [Pro Git has an excellent guide]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
