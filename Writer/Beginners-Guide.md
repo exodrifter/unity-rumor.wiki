@@ -8,7 +8,7 @@ Additionally, given the many different ways Rumor can be integrated, any sentenc
 
 A Rumor script is composed of many lines, each of which can contain a statement. A statement is something that can be understood by the Rumor dialog system. Every statement in Rumor starts with a command.
 
-Rumor also uses an abstract concept of a "stage". [The Stage][] is the current state of the dialog. For example, if someone says "orange", the stage now contains that person saying "orange". It's possible for multiple people to be saying something on the stage at once, as would be the case if people were speaking at the same time.
+Rumor also uses an abstract concept of a "stage". The Stage is the current state of the dialog. For example, if someone says "orange", the stage now contains that person saying "orange". It's possible for multiple people to be saying something on the stage at once, as would be the case if people were speaking at the same time.
 
 # Basic Example
 
@@ -198,6 +198,5 @@ say "The dialog has ended before this is printed.
 More commands can also be found in the [Command Reference][]
 
 [Integrating Rumor]: /exodrifter/unity-rumor/wiki/Integrating-Rumor
-[The Stage]: /exodrifter/unity-rumor/wiki/The-Stage
 [Expressions]: /exodrifter/unity-rumor/wiki/Expressions
 [Command Reference]: /exodrifter/unity-rumor/wiki/Commands
