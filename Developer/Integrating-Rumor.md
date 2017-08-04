@@ -117,7 +117,7 @@ You may want to add the ability to play sounds or trigger a number of different 
 
 ## Saving
 
-Serialization in Rumor doesn't save just the marker of where you are. Instead, when you serialize Rumor all of the compiled object code (the object representation of the script) along with the position of your iterator and what variables are in your scope are saved. If this is too much space or undesirable, you can also serialize just the scope.
+Serialization in Rumor doesn't save just the marker of where you are. Instead, when you serialize Rumor, all of the compiled object code (the object representation of the script) along with the position of your iterator and what variables are in your scope are saved. If this is too much space or undesirable, you can also serialize just the scope.
 
 You can use .NET serialization for Rumor, but you can't use Unity serialization because this library has been developed to be compatible with .NET applications.
 
