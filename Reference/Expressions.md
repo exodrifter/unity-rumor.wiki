@@ -150,6 +150,17 @@ Rumor implicitly converts non-boolean types into booleans if they are about to b
 
 Note that the `!` operator does not use an expression on both the left and right hand sides like most operators; it only operates on a right-hand expression.
 
+## Comparison Operators
+
+Comparison operators allow you to compare two number values. They only work with the types `int` and `float`.
+
+There are four comparison operators:
+
+* `<` Returns true if the right hand expression is less than the right hand expression
+* `<=` Returns true if the right hand expression is less than or equal to the right hand expression
+* `>` Returns true if the right hand expression is greater than the right hand expression
+* `>=` Returns true if the right hand expression is greater than or equal to the right hand expression
+
 ## Logic Operators
 
 There is one logic operator, the `.` operator. It can be used to execute public methods and access public member variables on objects. For example:
