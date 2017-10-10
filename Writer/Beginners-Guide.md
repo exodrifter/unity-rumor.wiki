@@ -6,7 +6,7 @@ Additionally, given the many different ways Rumor can be integrated, any sentenc
 
 # General Structure
 
-A Rumor script is composed of many lines, each of which can contain a statement. A statement is something that can be understood by the Rumor dialog system. Every statement in Rumor starts with a command.
+A Rumor script is a text file that contains commands. Usually, a programmer will load the script from disk and then compile it so it can be run in your game.
 
 # Basic Example
 
@@ -22,9 +22,9 @@ say "Me" "It sure is bright and sunny outside."
 say "Alex" "...It's raining. I thought that was your favourite weather?"
 ```
 
-This is a basic Rumor script. It contains one of the most commonly-used statements in Rumor: The `say` statement.
+This is a basic Rumor script. It contains one of the most commonly-used commands in Rumor: The `say` command.
 
-There are two versions of the say statement. The first is the word `say` followed by a string (which begins with `"`, contains text, and ends with `"`) on a line by itself, which is used for the default character (usually the narrator). The second form has the word `say` followed by two strings. In this case, the first string is the name of the character and the second string is what that character is saying.
+There are two versions of the say command. The first is the word `say` followed by a string (which begins with `"`, contains text, and ends with `"`) on a line by itself, which is used for the default character (usually the narrator). The second form has the word `say` followed by two strings. In this case, the first string is the name of the character and the second string is what that character is saying.
 
 When strings contain `"` characters, they need have a backslash prefixed to them. For example:
 
@@ -34,7 +34,7 @@ say "Alex" "Were you listening when I said \"The weather seems nice today\"?"
 
 # Commands
 
-All statements in Rumor are structured the same way; each starts with a "command" and can be followed by a number of arguments. This section will briefly go over default commands that are available to your disposal.
+All commands in Rumor are structured the same way; each starts with a "keyword" and can be followed by a number of arguments. This section will briefly go over default commands that are available to your disposal.
 
 ## $ (expression)
 The expression command starts with `$`. It executes any expression that follows it.
