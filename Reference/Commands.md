@@ -68,9 +68,9 @@ If `choices` is specified, the choices are cleared from the stage.
 ```
 elif [expression]:
 ```
-Can only be used directly after an if statement. Any indented children directly
+Can only be used directly after an if or elif statement. Any indented children directly
 after this command will be executed if and only if `expression` evaluates as
-true and the previous if statement(s) evaluated as false.
+true and the previous if or elif statement(s) evaluated as false.
 
 ## else
 ```
