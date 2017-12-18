@@ -106,9 +106,9 @@ part of this label.
 ```
 pause (expression)
 ```
-Pauses execution for `expression` seconds. If `expression` is not provided or
-it does not evaluate to a number, then execution is paused until the stage is
-advanced.
+Pauses execution for `expression` seconds and then auto-advances. If
+`expression` is not provided or it does not evaluate to a number, then
+execution is paused instead until the stage is manually advanced.
 
 ## return
 ```
