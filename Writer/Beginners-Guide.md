@@ -122,9 +122,9 @@ Control flow commands are more advanced, but also let you have more interactive 
 oranges = 3
 if { oranges < 3 }
   : You don't have enough oranges!
-if { oranges == 3 }
+elif { oranges == 3 }
   : You have just enough oranges.
-if { oranges > 3 }
+else
   : You have too many oranges!
 ```
 
