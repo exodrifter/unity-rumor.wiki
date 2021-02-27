@@ -13,4 +13,4 @@ Rumor is an open source Unity3D framework for writing dialog trees. It provides 
 - [Expressions](/exodrifter/unity-rumor/wiki/Expressions)
 
 # Archived documentation
-- [3.X](/exodrifter/unity-rumor/wiki/3)
+- [3.X](/exodrifter/unity-rumor/wiki/3.X)
