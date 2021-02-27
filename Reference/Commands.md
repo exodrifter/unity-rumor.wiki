@@ -12,6 +12,7 @@ This is a list of commands that are available in Rumor:
 - [label](#label)
 - [pause](#pause)
 - [return](#return)
+- [wait](#wait)
 
 ## : (set dialog)
 ```
@@ -118,3 +119,9 @@ return
 ```
 Stops execution. If this return statement is encountered after a `jump`, then
 execution is returned to the `jump` statement.
+
+## wait
+```
+wait
+```
+Pauses execution until the user advances the dialog.
