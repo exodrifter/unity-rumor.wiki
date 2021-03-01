@@ -16,3 +16,4 @@ You can see a list of games that use Rumor [here](/exodrifter/unity-rumor/wiki/G
 
 # Archived documentation
 - [3.X](/exodrifter/unity-rumor/wiki/3.X)
+- [4.X](/exodrifter/unity-rumor/wiki/4.X)
