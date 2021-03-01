@@ -5,14 +5,14 @@ Rumor is an open source Unity3D framework for writing dialog trees. It provides 
 You can see a list of games that use Rumor [here](/exodrifter/unity-rumor/wiki/Games-made-with-Rumor).
 
 # Writers
-- [Beginner's Guide](/exodrifter/unity-rumor/wiki/4.X-Beginners-Guide)
+- [Beginner's Guide](/exodrifter/unity-rumor/wiki/5.X-Beginners-Guide)
 
 # Coders
-- [Integrating Rumor](/exodrifter/unity-rumor/wiki/4.X-Integrating-Rumor)
+- [Integrating Rumor](/exodrifter/unity-rumor/wiki/5.X-Integrating-Rumor)
 
 # Reference
-- [Commands](/exodrifter/unity-rumor/wiki/4.X-Commands)
-- [Expressions](/exodrifter/unity-rumor/wiki/4.X-Expressions)
+- [Commands](/exodrifter/unity-rumor/wiki/5.X-Commands)
+- [Expressions](/exodrifter/unity-rumor/wiki/5.X-Expressions)
 
 # Archived documentation
 - [3.X](/exodrifter/unity-rumor/wiki/3.X)
